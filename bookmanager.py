@@ -270,7 +270,7 @@ while True:
 3 - Delete book
 4 - Search books
 5 - View details of all books
-0 - exit
+0 - Exit
 : '''
         )
 
@@ -344,3 +344,4 @@ while True:
 
     else:
         print("You have entered an invalid input. Please try again")
+
